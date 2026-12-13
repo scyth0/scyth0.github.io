@@ -98,6 +98,8 @@
   .doc .meta{margin-bottom:34px}
   .doc h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:26px;margin:40px 0 12px;color:var(--title)}
   .doc p{margin:0 0 14px} .doc ul{padding-left:20px;margin:0 0 14px} .doc li{margin:6px 0} .doc li::marker{color:var(--gold)}
+  .dl{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+  .btn.ghost2{border:1px solid var(--gold);color:var(--title)} .btn.ghost2:hover{color:var(--gold)}
   .note{border-left:3px solid var(--gold);background:var(--card);padding:14px 18px;border-radius:0 8px 8px 0;font-size:15px;color:var(--muted);margin-top:40px}
   .topbar{position:fixed;top:0;left:0;right:0;background:var(--navy);z-index:20}
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
@@ -125,7 +127,7 @@
   <p>The model includes leverage, coverage and cash flow ratios, and a credit comparison against Warner Music Group, Bertelsmann, RELX and Wolters Kluwer, with consistent definitions across all five companies.</p>
   <p><strong>The rating story.</strong> UMG is investment grade, and the existing facility has a rating-linked covenant. I mapped the rating agencies' published downgrade triggers against the model's ratios in each case. That showed which test was the tightest and how much room UMG had before it.</p>
   <p><strong>Sizing.</strong> I sized the backstop from a liquidity sources and uses analysis. The aim was to set the cash, the facility and the commercial paper programme it backs against the company's short-term obligations.</p>
-  <p><strong>The deck.</strong> I wrote most of the 21-slide coverage deck: industry, client, credit and the opportunity, ending in a recommendation and a proposed ticket for a 5+1+1 year facility.</p>
+  <p><strong>The deck.</strong> I wrote most of the 21-slide coverage deck (download below): industry, client, credit and the opportunity, ending in a recommendation and a proposed ticket for a 5+1+1 year facility.</p>
 
   <h2>What I learned</h2>
   <ul>
@@ -135,7 +137,12 @@
   </ul>
   <p>The next stage is a written credit proposal covering UMG's competitive position and pricing power, management, governance and major shareholders, the relationship case and the rating agencies' view.</p>
 
-  <div class="note">This is a student project. It is not an actual engagement, mandate or recommendation, and it uses only public information about UMG. The deck and model are internal to the programme, so they aren't shared here.</div>
+  <h2>Files</h2>
+  <div class="dl">
+    <a class="btn gold" href="/files/UMG_Coverage_Deck_Ansari.pdf" target="_blank" rel="noopener">Coverage deck (PDF, 21 slides)</a>
+    <a class="btn ghost2" href="/files/UMG_Credit_Model_Ansari.xlsx" download>Credit model (Excel)</a>
+  </div>
+  <div class="note">This is a student project from PSF Sentinel's educational programme. It is not an actual engagement, mandate or recommendation, and it uses only public information about UMG.</div>
 </main>
 <footer style="padding-top:40px">© 2026 Daniyal Ansari · Amsterdam</footer>
 <script>document.getElementById('toggle').onclick=()=>{const d=document.documentElement,t=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=t;localStorage.setItem('theme',t)};</script>
