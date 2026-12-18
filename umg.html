@@ -56,6 +56,15 @@
   </ul>
   <p>The next stage is a written credit proposal covering UMG's competitive position and pricing power, management, governance and major shareholders, the relationship case and the rating agencies' view.</p>
 
+  <h2 id="deck-h">Coverage deck</h2>
+  <div class="deck wide" id="deck" tabindex="0" aria-label="Coverage deck slides">
+    <img id="slide" src="/files/deck/s-01.jpg" alt="Slide 1 of the UMG coverage deck" width="1067" height="600">
+    <div class="deckbar"><button id="prev" aria-label="Previous slide">←</button><span id="count">1 / 21</span><button id="next" aria-label="Next slide">→</button></div>
+  </div>
+  <h2>Credit model</h2>
+  <p class="hint">A view of each sheet as it appears in Excel. Download the file to see the formulas.</p>
+  <div class="sheets wide" id="sheets"><button data-src="/files/model/01-cover.jpg" class=on>Cover</button><button data-src="/files/model/02-inputs.jpg">Inputs</button><button data-src="/files/model/03-model.jpg">Model</button><button data-src="/files/model/04-comps.jpg">Comps</button><button data-src="/files/model/05-umg.jpg">UMG</button><button data-src="/files/model/06-wmg.jpg">WMG</button><button data-src="/files/model/07-bertelsmann.jpg">Bertelsmann</button><button data-src="/files/model/08-relx.jpg">RELX</button><button data-src="/files/model/09-wkl.jpg">Wolters Kluwer</button><button data-src="/files/model/10-outputs.jpg">Outputs</button><button data-src="/files/model/11-charts.jpg">Charts</button></div>
+  <a class="sheet wide" id="sheetlink" href="/files/model/01-cover.jpg" target="_blank" rel="noopener"><img id="sheetimg" src="/files/model/01-cover.jpg" alt="Cover sheet of the UMG credit model"></a>
   <h2>Files</h2>
   <div class="btns">
     <a class="btn" href="/files/UMG_Coverage_Deck_Ansari.pdf" target="_blank" rel="noopener">Coverage deck (PDF, 21 slides)</a>
@@ -65,6 +74,17 @@
 </main>
 <footer><span>© 2026 Daniyal Ansari · Amsterdam</span><span><a href="mailto:daniyal@mdansari.nl">daniyal@mdansari.nl</a> · <a href="https://www.linkedin.com/in/muhammad-daniyal-ansari" target="_blank" rel="noopener">LinkedIn</a></span></footer>
 </div>
+<script>
+(function(){var n=21,i=1,img=document.getElementById('slide'),c=document.getElementById('count');
+function pad(k){return k<10?'0'+k:''+k}
+function go(k){i=(k-1+n)%n+1;img.src='/files/deck/s-'+pad(i)+'.jpg';img.alt='Slide '+i+' of the UMG coverage deck';c.textContent=i+' / '+n;var p=new Image();p.src='/files/deck/s-'+pad(i%n+1)+'.jpg'}
+document.getElementById('prev').onclick=function(){go(i-1)};document.getElementById('next').onclick=function(){go(i+1)};
+document.getElementById('deck').onkeydown=function(e){if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)};
+var x0=null;img.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});img.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?i+1:i-1);x0=null});
+img.onclick=function(){go(i+1)};
+var si=document.getElementById('sheetimg'),sl=document.getElementById('sheetlink');
+document.querySelectorAll('#sheets button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#sheets button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');si.src=b.dataset.src;sl.href=b.dataset.src;si.alt=b.textContent+' sheet of the UMG credit model'}})})();
+</script>
 <script src="/site.js"></script>
 </body>
 </html>
