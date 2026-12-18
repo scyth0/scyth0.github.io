@@ -1,5 +1,4 @@
 :root{--bg:#cdd2cb;--ink:#2a2c29;--muted:#6b7069;--rule:rgba(42,44,41,.16);--glass:rgba(255,255,255,.28);--frame:#232422;--paper:#d6dad3;--pill:#2a2c29;--pillfg:#eef0eb;--shade:.20}
-[data-theme=dusk]{--bg:#666a64;--ink:#eceee9;--muted:#c3c7bf;--rule:rgba(236,238,233,.2);--glass:rgba(255,255,255,.12);--frame:#2a2b29;--paper:#757a73;--pill:#eceee9;--pillfg:#2a2c29;--shade:.28}
 [data-theme=dark]{--bg:#232422;--ink:#d9dcd5;--muted:#91968e;--rule:rgba(217,220,213,.14);--glass:rgba(255,255,255,.06);--frame:#0f100f;--paper:#2e302d;--pill:#d9dcd5;--pillfg:#232422;--shade:.35}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -16,10 +15,6 @@ header.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-c
 .pillnav{display:flex;align-items:center;gap:2px;padding:4px;border:1px solid var(--rule);border-radius:10px;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:13px}
 .pillnav a{padding:6px 11px;color:var(--muted);border-radius:7px}.pillnav a:hover{color:var(--ink)}
 .pillnav a.cta{background:var(--pill);color:var(--pillfg);font-weight:600;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;margin-left:4px}
-.themes{display:flex;gap:5px;padding:0 8px 0 6px;border-right:1px solid var(--rule);margin-right:4px}
-.themes button{width:15px;height:15px;border-radius:50%;border:1px solid var(--rule);cursor:pointer;outline-offset:2px}
-.themes button[data-t=light]{background:#cdd2cb}.themes button[data-t=dusk]{background:#666a64}.themes button[data-t=dark]{background:#232422}
-.themes button.on{box-shadow:0 0 0 1.5px var(--bg),0 0 0 2.5px var(--ink)}
 .hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:0 24px}
 .hero h1{font-size:clamp(40px,5.4vw,78px);line-height:1.04;max-width:15ch}
 .hero .sub{margin-top:22px;color:var(--muted);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
@@ -97,3 +92,7 @@ html,body{overflow-x:clip}
 header.bar{background:linear-gradient(var(--bg) 55%,transparent);transition:background .5s}
 .wide{width:min(1100px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%)}
 .sheet{max-height:80vh}
+.themes{display:flex;gap:2px;padding:2px;margin-right:6px;border-radius:8px;background:var(--rule)}
+.themes button{display:flex;align-items:center;gap:5px;border:0;background:transparent;color:var(--muted);font:500 12.5px "Geist",sans-serif;padding:5px 9px;border-radius:6px;cursor:pointer}
+.themes button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.themes button.on{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.18)}
